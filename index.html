@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="James Developer and Designer — websites, graphics and digital solutions.">
+<title>James Developer and Designer | Build • Design • Grow</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#050d1d;--panel:#0a1931;--panel2:#0d2140;--blue:#087dff;--cyan:#21c8f6;--white:#f5f9ff;--muted:#b7c7dc;--line:#174575}
+*{box-sizing:border-box;margin:0;padding:0;scroll-behavior:smooth}
+body{background:var(--bg);color:var(--white);font-family:"DM Sans",Arial,sans-serif;line-height:1.65}
+a{color:inherit;text-decoration:none}
+.wrap{width:min(1120px,90%);margin:auto}
+header{position:sticky;top:0;z-index:20;background:#050d1df2;backdrop-filter:blur(14px);border-bottom:1px solid #17365b}
+.nav{min-height:78px;display:flex;align-items:center;justify-content:space-between;gap:25px}
+.brand{display:flex;align-items:center;gap:12px;font-family:"Space Grotesk",sans-serif;font-weight:700;line-height:1.15}
+.brand img{width:52px;height:52px}.brand small{display:block;color:var(--cyan);font-size:14px}
+nav{display:flex;align-items:center;gap:25px}nav a{font-size:14px;font-weight:700;color:#dce8f8}nav a:hover{color:var(--cyan)}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;padding:12px 21px;border-radius:30px;background:linear-gradient(100deg,#0877f9,#13b8f5);font-weight:700;box-shadow:0 9px 28px #087dff35;transition:.2s}
+.btn:hover{transform:translateY(-2px);filter:brightness(1.1)}.btn.ghost{background:transparent;border:1px solid #168dff;box-shadow:none}
+.hero{position:relative;overflow:hidden;padding:82px 0 76px;background:radial-gradient(ellipse at 78% 48%,#0a3470 0,#081d3d 34%,#050d1d 72%)}
+.hero:before,.hero:after{content:"";position:absolute;width:460px;height:460px;border:1px solid #0c78e933;border-radius:50%;right:-140px;top:-190px;box-shadow:0 0 0 35px #0c78e90a,0 0 0 75px #0c78e907}
+.hero-grid{position:relative;z-index:1;display:grid;grid-template-columns:1.05fr .95fr;align-items:center;gap:45px}
+.eyebrow{display:inline-block;border:1px solid #176bc0;border-radius:30px;padding:6px 13px;color:#bceaff;font-size:12px;font-weight:700;letter-spacing:.6px;margin-bottom:18px;background:#0b2a50}
+h1,h2,h3{font-family:"Space Grotesk",sans-serif;line-height:1.15}
+h1{font-size:clamp(40px,6vw,66px);letter-spacing:-2.4px}h1 span,.gradient{background:linear-gradient(90deg,#fff,#22c8f6 70%);-webkit-background-clip:text;background-clip:text;color:transparent}
+.hero-copy p{max-width:560px;color:#c6d7ed;font-size:18px;margin:20px 0 27px}.hero-actions{display:flex;gap:13px;flex-wrap:wrap}
+.hero-art{min-height:330px;display:grid;place-items:center;position:relative}
+.orbit{position:absolute;width:390px;height:160px;border:2px solid #078dff;border-radius:50%;transform:rotate(-15deg);box-shadow:0 0 24px #087dff80,inset 0 0 22px #087dff50}
+.orbit.two{width:440px;height:190px;transform:rotate(16deg);border-color:#21c8f6;opacity:.55}
+.laptop{position:relative;width:min(390px,90%);z-index:2;filter:drop-shadow(0 20px 25px #007bff55)}
+.screen{height:225px;border:7px solid #829bbd;border-bottom-width:12px;border-radius:17px 17px 8px 8px;background:linear-gradient(145deg,#102c54,#030a17);display:grid;place-items:center;box-shadow:inset 0 0 35px #087dff44}
+.screen svg{width:125px;height:125px}.screen:after{content:"JD  /  DIGITAL STUDIO";font:600 11px monospace;color:#39c8ff;letter-spacing:2px}
+.base{height:15px;background:linear-gradient(#c7d9f0,#516b8e 60%,#172e4e);width:112%;margin-left:-6%;border-radius:2px 2px 15px 15px}
+.tech-chip{position:absolute;z-index:3;padding:10px 13px;border:1px solid #168dff;border-radius:12px;background:#081a34;color:#6bdcff;font-weight:800;box-shadow:0 0 22px #087dff55}
+.chip-one{top:18px;right:13%}.chip-two{bottom:26px;left:3%}.chip-three{bottom:20px;right:5%}
+section{padding:75px 0}.section-head{text-align:center;margin-bottom:35px}.kicker{color:var(--cyan);font-size:12px;font-weight:800;letter-spacing:2px;text-transform:uppercase}
+h2{font-size:clamp(29px,4vw,42px);margin:8px 0}.section-head p{color:var(--muted)}
+.cards{display:grid;grid-template-columns:repeat(4,1fr);gap:17px}
+.card{padding:23px 20px;border:1px solid var(--line);border-radius:17px;background:linear-gradient(145deg,#0d2343,#07152a);transition:.22s}
+.card:hover{transform:translateY(-5px);border-color:#1ebdf6;box-shadow:0 14px 30px #00152e}
+.icon{width:52px;height:52px;display:grid;place-items:center;border-radius:15px;background:#0b3b70;color:#39c8ff;font-size:26px;margin-bottom:15px}
+.card h3{font-size:18px;margin-bottom:9px}.card p{font-size:14px;color:#bdcde1}.learn{display:inline-block;margin-top:14px;color:#35c8ff;font-size:13px;font-weight:700}
+.about{background:#07162b;border-block:1px solid #14375d}
+.about-grid{display:grid;grid-template-columns:1.1fr .9fr;gap:55px;align-items:center}
+.about-copy p{color:#c2d2e6;margin:15px 0}.feature-list{display:grid;gap:13px}
+.feature{display:flex;align-items:center;gap:14px;padding:14px 16px;background:#0b2140;border:1px solid #174575;border-radius:13px}
+.feature b{display:block}.feature small{color:#b9cbe1}.feature .icon{flex:none;margin:0;width:43px;height:43px}
+.portfolio-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.work{min-height:180px;border-radius:17px;border:1px solid #17518b;padding:22px;display:flex;flex-direction:column;justify-content:flex-end;overflow:hidden;position:relative;background:radial-gradient(circle at 75% 20%,#1267ba,#0a1e3a 55%,#071326)}
+.work:before{content:attr(data-symbol);position:absolute;right:18px;top:10px;font-size:78px;font-weight:800;color:#32bdfb30;font-family:"Space Grotesk"}
+.work h3,.work p{position:relative}.work p{font-size:13px;color:#c2d2e6}
+.contact{background:linear-gradient(110deg,#07162b,#0b2c58);border-top:1px solid #174575}
+.contact-box{max-width:850px;margin:auto;display:grid;grid-template-columns:1fr 1fr;gap:14px}
+.contact-item{padding:17px;border:1px solid #1a568c;background:#081c37;border-radius:13px;overflow-wrap:anywhere}
+.contact-item strong{display:block;color:#38c9f6;font-size:12px;letter-spacing:1px;margin-bottom:5px}
+.contact-item a:hover{color:var(--cyan)}
+footer{padding:28px 0;background:#030916;border-top:1px solid #15365a}
+.foot{display:flex;align-items:center;justify-content:space-between;gap:20px;flex-wrap:wrap}.foot p{color:#9eb2cc;font-size:13px}
+@media(max-width:850px){.cards{grid-template-columns:repeat(2,1fr)}.hero-grid{grid-template-columns:1fr;text-align:center}.hero-copy p{margin-left:auto;margin-right:auto}.hero-actions{justify-content:center}.hero-art{min-height:300px}.about-grid{grid-template-columns:1fr;gap:30px}}
+@media(max-width:620px){.nav{padding:12px 0;flex-direction:column;gap:12px}nav{gap:15px;flex-wrap:wrap;justify-content:center}nav a{font-size:12px}.nav>.btn{display:none}.hero{padding:58px 0}.hero-copy p{font-size:16px}.cards,.portfolio-grid,.contact-box{grid-template-columns:1fr}.hero-art{min-height:260px}.orbit{width:290px;height:120px}.orbit.two{width:330px;height:145px}.screen{height:175px}.laptop{width:300px}section{padding:58px 0}}
+</style>
+</head>
+<body>
+<header><div class="wrap nav">
+<a class="brand" href="#home"><img src="logo.svg" alt="JD logo"><span>James Developer<small>and Designer</small></span></a>
+<nav><a href="#home">Home</a><a href="#about">About</a><a href="#services">Services</a><a href="#portfolio">Portfolio</a><a href="#contact">Contact</a></nav>
+<a class="btn" href="#contact">Let's Talk ↗</a>
+</div></header>
+<main>
+<section class="hero" id="home"><div class="wrap hero-grid">
+<div class="hero-copy"><span class="eyebrow">✦ WELCOME TO MY DIGITAL STUDIO</span>
+<h1>James Developer<br><span>and Designer</span></h1>
+<p>Your trusted partner for web development, graphic design and digital solutions. Your ideas, our expertise!</p>
+<div class="hero-actions"><a class="btn" href="#services">Explore My Services →</a><a class="btn ghost" href="#portfolio">View Portfolio</a></div>
+</div>
+<div class="hero-art" aria-label="Illustration of a laptop with code">
+<div class="orbit"></div><div class="orbit two"></div>
+<span class="tech-chip chip-one">HTML · CSS · JS</span><span class="tech-chip chip-two">CREATIVE DESIGN</span><span class="tech-chip chip-three">DIGITAL</span>
+<div class="laptop"><div class="screen"><svg viewBox="0 0 120 120" fill="none"><path d="M43 29 14 60l29 31M77 29l29 31-29 31M68 18 51 102" stroke="#24c8ff" stroke-width="9" stroke-linecap="round" stroke-linejoin="round"/></svg></div><div class="base"></div></div>
+</div></div></section>
+<section id="services"><div class="wrap"><div class="section-head"><div class="kicker">What I can do for you</div><h2>My <span class="gradient">Services</span></h2><p>Creative digital services to help your ideas and business grow.</p></div>
+<div class="cards">
+<article class="card"><div class="icon">⌘</div><h3>Business Promotion Websites</h3><p>Modern websites that showcase your products and services, promote your business and help customers find you online.</p><a class="learn" href="#contact">Learn more →</a></article>
+<article class="card"><div class="icon">▣</div><h3>Company Websites</h3><p>Professional websites that introduce your company, explain what you do and share your projects and contact details.</p><a class="learn" href="#contact">Learn more →</a></article>
+<article class="card"><div class="icon">⚙</div><h3>Software Solutions</h3><p>Useful digital tools planned around your needs to organize information and make everyday tasks easier.</p><a class="learn" href="#contact">Learn more →</a></article>
+<article class="card"><div class="icon">✦</div><h3>Graphics and Posters</h3><p>Custom designs for birthdays, marriages, shops, advertisements and other special occasions.</p><a class="learn" href="#contact">Learn more →</a></article>
+</div></div></section>
+<section class="about" id="about"><div class="wrap about-grid"><div class="about-copy"><div class="kicker">A little about me</div><h2>Turning Ideas into <span class="gradient">Reality</span></h2>
+<p>Welcome to James Developer and Designer! My name is Yaikoob (James), and I am Ethiopian, living in Southern Ethiopia.</p>
+<p>As a web developer and designer, I am here to provide you with reliable, comprehensive services. You can come to us and order whatever you need at a 35% discount. From us to you, and you with us!</p><a class="btn" href="#contact">Work With Me →</a></div>
+<div class="feature-list">
+<div class="feature"><div class="icon">⌘</div><div><b>Creative Thinking</b><small>Fresh ideas and original solutions.</small></div></div>
+<div class="feature"><div class="icon">⚡</div><div><b>Reliable Service</b><small>Clear communication and care.</small></div></div>
+<div class="feature"><div class="icon">◇</div><div><b>Modern Design</b><small>Clean and user-friendly experiences.</small></div></div>
+<div class="feature"><div class="icon">✓</div><div><b>Customer Focus</b><small>Your goals come first.</small></div></div>
+</div></div></section>
+<section id="portfolio"><div class="wrap"><div class="section-head"><div class="kicker">Ideas made visible</div><h2>My <span class="gradient">Portfolio</span></h2><p>Some examples of digital work I can create for clients.</p></div>
+<div class="portfolio-grid"><article class="work" data-symbol="&lt;/&gt;"><h3>Business Website</h3><p>Modern online presence for your business.</p></article><article class="work" data-symbol="▣"><h3>Company Website</h3><p>Professional pages for teams and organizations.</p></article><article class="work" data-symbol="✦"><h3>Creative Graphics</h3><p>Posters and designs for special occasions.</p></article></div></div></section>
+<section class="contact" id="contact"><div class="wrap"><div class="section-head"><div class="kicker">Let's connect</div><h2>Have a Project in <span class="gradient">Mind?</span></h2><p>Thank you for visiting. Contact me and let's discuss your idea.</p></div>
+<div class="contact-box"><div class="contact-item"><strong>EMAIL</strong><a href="mailto:jamesradiam05@gmail.com">jamesradiam05@gmail.com</a></div>
+<div class="contact-item"><strong>PHONE</strong><a href="tel:+251904954096">+251904954096</a> / <a href="tel:+251701160496">+251701160496</a></div>
+<div class="contact-item"><strong>TELEGRAM</strong><a href="https://t.me/JamesRadiam" target="_blank" rel="noopener">@JamesRadiam</a></div>
+<div class="contact-item"><strong>SPECIAL OFFER</strong>Ask about the 35% discount on your order.</div></div></div></section>
+</main>
+<footer><div class="wrap foot"><a class="brand" href="#home"><img src="logo.svg" alt=""><span>James Developer<small>and Designer</small></span></a><p>Build • Design • Grow</p><p>© 2026 James Developer and Designer. Thank you for your visit.</p></div></footer>
+</body></html>
